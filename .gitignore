@@ -1,0 +1,16 @@
+# Virtual environments
+venv/
+venv2/
+venv_test/
+env/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Agent specifics
+debug/
+downloads/
